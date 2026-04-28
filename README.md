@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏦 Bank Fraud Detection using Machine Learning
 
 ![Python](https://img.shields.io/badge/Python-3.11+-blue)
@@ -328,3 +329,7 @@ Prathyusha Engineering College, Tamil Nadu
 ## 📄 License
 
 This project is licensed under the MIT License.
+=======
+# bank-fraud-detection
+AI-powered real-time bank fraud detection using XGBoost, SMOTE, SHAP, FastAPI and Streamlit
+>>>>>>> 0053379a9ad305bbe770c998046d7bf9618f8117
