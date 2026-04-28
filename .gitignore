@@ -1,0 +1,7 @@
+fraud_env/
+data/creditcard.csv
+data/processed/
+__pycache__/
+*.pyc
+.vscode/
+*.pkl

@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Fraud Detection — Drift Report</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 40px;
+            background: #f8f9fa; }
+    h1 { color: #2c3e50; }
+    h2 { color: #495057; border-bottom: 2px solid #dee2e6;
+          padding-bottom: 8px; }
+    .summary { display: flex; gap: 20px; margin: 20px 0; }
+    .card { background: white; border-radius: 8px;
+             padding: 20px 30px; text-align: center;
+             box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+    .card h3 { margin: 0; font-size: 2em; }
+    .card p { margin: 5px 0 0; color: #6c757d; }
+    .green { color: #28a745; }
+    .red   { color: #dc3545; }
+    .amber { color: #ffc107; }
+    table { width: 100%; border-collapse: collapse;
+             background: white; border-radius: 8px;
+             overflow: hidden;
+             box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+    th { background: #343a40; color: white; padding: 12px;
+          text-align: left; }
+    td { padding: 10px 12px; border-bottom:
+          1px solid #dee2e6; }
+    .alert { background: #fff3cd; border: 1px solid #ffc107;
+              border-radius: 8px; padding: 15px 20px;
+              margin: 15px 0; color: #856404; }
+    .success { background: #d4edda; border: 1px solid #28a745;
+                border-radius: 8px; padding: 15px 20px;
+                margin: 15px 0; color: #155724; }
+  </style>
+</head>
+<body>
+  <h1>🏦 Bank Fraud Detection — Drift Report</h1>
+  <p>Generated automatically by the drift detection system.</p>
+
+  <h2>📊 Summary</h2>
+  <div class="summary">
+    <div class="card">
+      <h3>30</h3>
+      <p>Total Features</p>
+    </div>
+    <div class="card">
+      <h3 class="red">1</h3>
+      <p>Drifted Features</p>
+    </div>
+    <div class="card">
+      <h3 class="green">29</h3>
+      <p>Stable Features</p>
+    </div>
+    <div class="card">
+      <h3 class="amber">0.47%</h3>
+      <p>Original Fraud Rate</p>
+    </div>
+    <div class="card">
+      <h3 class="red">0.79%</h3>
+      <p>Drifted Fraud Rate</p>
+    </div>
+  </div>
+
+  <div class="success">✅ <b>No significant drift.</b> Model is stable.</div>
+
+  <h2>🔍 Feature Drift Analysis</h2>
+  <table>
+    <tr>
+      <th>Feature</th>
+      <th>KS Statistic</th>
+      <th>P-Value</th>
+      <th>Ref Mean</th>
+      <th>Current Mean</th>
+      <th>Ref Std</th>
+      <th>Current Std</th>
+      <th>Status</th>
+    </tr>
+    
+    <tr style="background:#fff3cd">
+      <td><b>V20</b></td>
+      <td>0.0334</td>
+      <td>0.0076</td>
+      <td>-0.0187</td>
+      <td>0.0065</td>
+      <td>0.7852</td>
+      <td>0.6495</td>
+      <td style="color:#856404;font-weight:bold">⚠️ DRIFTED</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V27</b></td>
+      <td>0.0222</td>
+      <td>0.1701</td>
+      <td>0.0098</td>
+      <td>0.0095</td>
+      <td>0.3983</td>
+      <td>0.3685</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V3</b></td>
+      <td>0.0218</td>
+      <td>0.1857</td>
+      <td>-0.0061</td>
+      <td>0.0209</td>
+      <td>1.5037</td>
+      <td>1.4979</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V7</b></td>
+      <td>0.0212</td>
+      <td>0.2112</td>
+      <td>-0.0122</td>
+      <td>0.0148</td>
+      <td>1.37</td>
+      <td>1.1401</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V17</b></td>
+      <td>0.0202</td>
+      <td>0.2595</td>
+      <td>0.016</td>
+      <td>-0.0025</td>
+      <td>0.7592</td>
+      <td>0.7957</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V21</b></td>
+      <td>0.0198</td>
+      <td>0.2809</td>
+      <td>-0.0042</td>
+      <td>0.0211</td>
+      <td>0.8451</td>
+      <td>0.7596</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V8</b></td>
+      <td>0.0196</td>
+      <td>0.2921</td>
+      <td>-0.0236</td>
+      <td>0.0046</td>
+      <td>1.3045</td>
+      <td>1.1694</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>Time_Scaled</b></td>
+      <td>0.0186</td>
+      <td>0.3527</td>
+      <td>0.0017</td>
+      <td>-0.0039</td>
+      <td>0.9937</td>
+      <td>1.0036</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V22</b></td>
+      <td>0.0186</td>
+      <td>0.3527</td>
+      <td>-0.0073</td>
+      <td>-0.0145</td>
+      <td>0.7389</td>
+      <td>0.7351</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V18</b></td>
+      <td>0.0184</td>
+      <td>0.3657</td>
+      <td>0.0213</td>
+      <td>-0.0027</td>
+      <td>0.8188</td>
+      <td>0.8214</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V16</b></td>
+      <td>0.0176</td>
+      <td>0.421</td>
+      <td>-0.0019</td>
+      <td>0.0107</td>
+      <td>0.8607</td>
+      <td>0.8398</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V19</b></td>
+      <td>0.017</td>
+      <td>0.4654</td>
+      <td>0.0088</td>
+      <td>-0.0025</td>
+      <td>0.8115</td>
+      <td>0.8163</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V10</b></td>
+      <td>0.0164</td>
+      <td>0.512</td>
+      <td>0.0264</td>
+      <td>0.0074</td>
+      <td>1.1101</td>
+      <td>1.064</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V25</b></td>
+      <td>0.0162</td>
+      <td>0.528</td>
+      <td>0.0027</td>
+      <td>-0.0036</td>
+      <td>0.5225</td>
+      <td>0.5156</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V6</b></td>
+      <td>0.0158</td>
+      <td>0.5605</td>
+      <td>0.0063</td>
+      <td>0.0447</td>
+      <td>1.3607</td>
+      <td>1.3135</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V12</b></td>
+      <td>0.0158</td>
+      <td>0.5605</td>
+      <td>-0.0015</td>
+      <td>-0.0119</td>
+      <td>0.9548</td>
+      <td>0.9653</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V28</b></td>
+      <td>0.0156</td>
+      <td>0.577</td>
+      <td>-0.0084</td>
+      <td>0.0009</td>
+      <td>0.2965</td>
+      <td>0.2597</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V14</b></td>
+      <td>0.0154</td>
+      <td>0.5937</td>
+      <td>0.0114</td>
+      <td>0.0006</td>
+      <td>0.9109</td>
+      <td>0.9147</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V24</b></td>
+      <td>0.015</td>
+      <td>0.6272</td>
+      <td>0.0037</td>
+      <td>-0.0007</td>
+      <td>0.613</td>
+      <td>0.6002</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V11</b></td>
+      <td>0.0148</td>
+      <td>0.6441</td>
+      <td>0.0085</td>
+      <td>0.0087</td>
+      <td>0.9962</td>
+      <td>1.0162</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V1</b></td>
+      <td>0.0138</td>
+      <td>0.7279</td>
+      <td>0.0097</td>
+      <td>0.0433</td>
+      <td>2.0191</td>
+      <td>1.7975</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V13</b></td>
+      <td>0.0138</td>
+      <td>0.7279</td>
+      <td>-0.0197</td>
+      <td>-0.0356</td>
+      <td>0.9894</td>
+      <td>1.0059</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V9</b></td>
+      <td>0.0132</td>
+      <td>0.7764</td>
+      <td>-0.0054</td>
+      <td>-0.003</td>
+      <td>1.1168</td>
+      <td>1.0912</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V5</b></td>
+      <td>0.013</td>
+      <td>0.7921</td>
+      <td>-0.0004</td>
+      <td>-0.0102</td>
+      <td>1.4328</td>
+      <td>1.2715</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V2</b></td>
+      <td>0.0124</td>
+      <td>0.8368</td>
+      <td>-0.023</td>
+      <td>0.0398</td>
+      <td>1.7352</td>
+      <td>1.4653</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>Amount_Scaled</b></td>
+      <td>0.0116</td>
+      <td>0.8897</td>
+      <td>-0.002</td>
+      <td>-0.0007</td>
+      <td>0.9553</td>
+      <td>0.8847</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V23</b></td>
+      <td>0.011</td>
+      <td>0.9229</td>
+      <td>0.0034</td>
+      <td>0.0084</td>
+      <td>0.6844</td>
+      <td>0.5187</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V26</b></td>
+      <td>0.0104</td>
+      <td>0.9497</td>
+      <td>-0.0038</td>
+      <td>0.0012</td>
+      <td>0.4802</td>
+      <td>0.4822</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V4</b></td>
+      <td>0.009</td>
+      <td>0.9874</td>
+      <td>0.0053</td>
+      <td>-0.0003</td>
+      <td>1.4187</td>
+      <td>1.3831</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+    <tr style="background:#d4edda">
+      <td><b>V15</b></td>
+      <td>0.0086</td>
+      <td>0.9926</td>
+      <td>0.0019</td>
+      <td>-0.0051</td>
+      <td>0.9123</td>
+      <td>0.9002</td>
+      <td style="color:#155724;font-weight:bold">✅ Stable</td>
+    </tr>
+  </table>
+
+  <h2>⚡ Simulated Future Drift</h2>
+  <table>
+    <tr><th>Metric</th><th>Value</th></tr>
+    <tr><td>Original Fraud Rate</td>
+        <td>0.47%</td></tr>
+    <tr><td>Drifted Fraud Rate</td>
+        <td>0.79%</td></tr>
+    <tr><td>Change</td>
+        <td>+0.32%</td></tr>
+    <tr><td>Recommendation</td>
+        <td>✅ Model stable</td></tr>
+  </table>
+
+  <br>
+  <p style="color:#6c757d; font-size:0.9em;">
+    Generated by Bank Fraud Detection System v1.0
+  </p>
+</body>
+</html>
